@@ -1,6 +1,4 @@
-# 🌱 EcoAção
-
----
+# Portifólio DevMax #
 
 ## 📄 Termo de Abertura do Projeto
 
@@ -9,41 +7,39 @@
 ## 📌 Controle de Versões
 
 - **Versão:** 1.0  
-- **Data:** 30/03/2026  
-- **Autor:** Brayan Alves  
+- **Data:** 06/04/2026  
+- **Autor:** Maxwillian Santana  
 - **Nota da Revisão:** Início do projeto  
 
 ---
 
 ## 🎯 Objetivos do Projeto
 
-Criar uma plataforma de conexão e gestão de voluntariado sustentável, promovendo ações e iniciativas dos alunos voltadas ao meio ambiente dentro da escola.
+Criar um Pórtifolio pessoal
 
 ---
 
 ## 📖 Justificativa
 
-Melhorar o meio ambiente através do protagonismo dos alunos, incentivando a colaboração voluntária de forma sustentável.
+- Melhorar a visibilidade profissional, demonstrar habilidades técnicas na prática e apresentar projetos pessoais e acadêmicos, evidenciando a evolução contínua, a capacidade de resolução de problemas e o preparo para oportunidades no mercado de tecnologia.
 
 ---
 
 ## 🛠️ Descrição do Projeto e Principais Requisitos
 
-- Sistema de publicação (fotos e textos)  
-- Conexão entre usuários e busca por voluntários  
-- Sistema de pontuação (Créditos Verdes)  
-- Mapa de locais que necessitam de voluntários  
-- Geração de relatórios para a direção  
-
+- Exibir informações pessoais e profissionais
+- Listar projetos com descrição, tecnologias utilizadas e objetivos
+- Permitir acesso a repositórios de código (ex: GitHub)
+- Disponibilizar links para demonstrações ou aplicações publicadas
+- Apresentar seção de contato
 ---
 
 ## 👥 Equipe do Projeto
 
-- **Full Stack:** Lucas  
-- **DBA:** Max  
+- **Full Stack:** Maxwillian  
 
 ### 📌 Gerente do Projeto
-- Brayan  
+- Maxwillian 
 
 ### 💼 Patrocinador
 - Yuri  
@@ -52,42 +48,39 @@ Melhorar o meio ambiente através do protagonismo dos alunos, incentivando a col
 
 ## ⚠️ Premissas e Restrições
 
-- O voluntário não pode acessar os relatórios  
-- Projetos precisam de revisão e autorização da direção  
-- Projetos devem ter número mínimo e máximo de voluntários  
-- Cada ação terá pontuação baseada no objetivo e dificuldade  
+- O sistema possui níveis de acesso, onde voluntários não podem visualizar relatórios administrativos.
+- Todos os projetos passam por revisão e autorização da direção antes de serem publicados. 
 
 ---
 
 ## 📦 Entregáveis
 
 ### 📑 Documentação
-- Protótipo (simulação do produto final)  
-- Documentação de arquitetura  
+- Pagina Web (simulação do produto final)  
+- Documentação de arquitetura 
 
 ### 🧱 Estrutura
 - Modelo conceitual  
 - Modelo lógico  
-- Configuração do banco de dados  
 
 ### 💻 Código
-- Primeira versão em Java com funcionalidades implementadas  
+- Primeira versão em *HTML* e *CSS* com funcionalidades implementadas  
 
 ---
 
 ## 🗓️ Marcos do Projeto
 
-- **Semana 1:** Protótipo inicial aprovado  
-- **Semana 3:** Fase de testes  
-- **Semana 5:** Feedback com usuários de teste  
-- **Semana 6:** Lançamento oficial  
+- ** Dia 1:** Protótipo inicial aprovado  
+- ** Dia 2: ** Codificação do HTML  
+- ** Dia 3: ** Codificação do CSS
+- ** Dia 4: ** Lançamento oficial  
 
 ---
 
 ## ⚡ Riscos
 
 ### 🔧 Riscos Técnicos
-Possíveis falhas nas funcionalidades do sistema.  
+Possíveis falhas nas funcionalidades do sistema como a responsividade.  
 **Plano B:** Revisão e reconfiguração da aplicação.
 
 ### ⏳ Riscos de Prazo
@@ -95,36 +88,28 @@ Atrasos por dependências externas.
 **Plano B:** Buffer de 20% no cronograma.
 
 ### 👤 Riscos de Recursos
-Saída de membros-chave do projeto.  
-**Plano B:** Triagem e contratação de novos profissionais.
+Indisponibilidade do desenvolvedor principal por motivos pessoais ou acadêmicos.  
+**Plano B:** Organização do código, versionamento no GitHub e documentação clara para facilitar a retomada do projeto..
 
 ---
 
 ## 💰 Fluxo de Caixa do Projeto
 
-**Valor total:** R$ 25.000  
+**Valor total:** R$ 5.000  
 
 ### 💵 Custos
 
-- Full Stack  
-  - Valor/hora: R$ 21,00  
-  - Mensal: R$ 5.040  
-
-- DBA  
-  - Valor/hora: R$ 34,00  
-  - Mensal: R$ 8.160  
-
-- Gestor de Projetos  
-  - Valor/hora: R$ 30,00  
-  - Mensal: R$ 7.200  
+- Desenvolvedor Junior
+  - Valor/hora: R$ 15,00  
+  - Mensal: R$ 2.326  
 
 ---
 
 ### 📊 Resumo Financeiro
 
-- **Total de salários:** R$ 20.400  
-- **Contingência:** R$ 1.250  
-- **Tecnologia:** R$ 2.000  
-- **Marketing:** R$ 1.350  
+- **Total de salários:** R$ 2.326  
+- **Contingência:** R$ 727  
+- **Tecnologia:** R$ 1.163  
+- **Marketing:** R$ 784 
 
 ---
