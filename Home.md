@@ -1,10 +1,10 @@
 # Portifólio DevMax #
 
-## 📄 Termo de Abertura do Projeto
+##  Termo de Abertura do Projeto
 
 ---
 
-## 📌 Controle de Versões
+##  Controle de Versões
 
 - **Versão:** 1.0  
 - **Data:** 06/04/2026  
@@ -13,19 +13,19 @@
 
 ---
 
-## 🎯 Objetivos do Projeto
+##  Objetivos do Projeto
 
 Criar um Pórtifolio pessoal
 
 ---
 
-## 📖 Justificativa
+##  Justificativa
 
 - Melhorar a visibilidade profissional, demonstrar habilidades técnicas na prática e apresentar projetos pessoais e acadêmicos, evidenciando a evolução contínua, a capacidade de resolução de problemas e o preparo para oportunidades no mercado de tecnologia.
 
 ---
 
-## 🛠️ Descrição do Projeto e Principais Requisitos
+##  Descrição do Projeto e Principais Requisitos
 
 - Exibir informações pessoais e profissionais
 - Listar projetos com descrição, tecnologias utilizadas e objetivos
@@ -34,41 +34,41 @@ Criar um Pórtifolio pessoal
 - Apresentar seção de contato
 ---
 
-## 👥 Equipe do Projeto
+##  Equipe do Projeto
 
 - **Full Stack:** Maxwillian  
 
-### 📌 Gerente do Projeto
+###  Gerente do Projeto
 - Maxwillian 
 
-### 💼 Patrocinador
+###  Patrocinador
 - Yuri  
 
 ---
 
-## ⚠️ Premissas e Restrições
+##  Premissas e Restrições
 
 - O sistema possui níveis de acesso, onde voluntários não podem visualizar relatórios administrativos.
 - Todos os projetos passam por revisão e autorização da direção antes de serem publicados. 
 
 ---
 
-## 📦 Entregáveis
+##  Entregáveis
 
-### 📑 Documentação
+###  Documentação
 - Pagina Web (simulação do produto final)  
 - Documentação de arquitetura 
 
-### 🧱 Estrutura
+###  Estrutura
 - Modelo conceitual  
 - Modelo lógico  
 
-### 💻 Código
+###  Código
 - Primeira versão em *HTML* e *CSS* com funcionalidades implementadas  
 
 ---
 
-## 🗓️ Marcos do Projeto
+##  Marcos do Projeto
 
 - ** Dia 1:** Protótipo inicial aprovado  
 - ** Dia 2: ** Codificação do HTML  
@@ -77,13 +77,13 @@ Criar um Pórtifolio pessoal
 
 ---
 
-## ⚡ Riscos
+##  Riscos
 
-### 🔧 Riscos Técnicos
+###  Riscos Técnicos
 Possíveis falhas nas funcionalidades do sistema como a responsividade.  
 **Plano B:** Revisão e reconfiguração da aplicação.
 
-### ⏳ Riscos de Prazo
+### Riscos de Prazo
 Atrasos por dependências externas.  
 **Plano B:** Buffer de 20% no cronograma.
 
@@ -93,11 +93,11 @@ Indisponibilidade do desenvolvedor principal por motivos pessoais ou acadêmicos
 
 ---
 
-## 💰 Fluxo de Caixa do Projeto
+##  Fluxo de Caixa do Projeto
 
 **Valor total:** R$ 5.000  
 
-### 💵 Custos
+###  Custos
 
 - Desenvolvedor Junior
   - Valor/hora: R$ 15,00  
@@ -105,7 +105,7 @@ Indisponibilidade do desenvolvedor principal por motivos pessoais ou acadêmicos
 
 ---
 
-### 📊 Resumo Financeiro
+###  Resumo Financeiro
 
 - **Total de salários:** R$ 2.326  
 - **Contingência:** R$ 727  
